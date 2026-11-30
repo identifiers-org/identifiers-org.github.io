@@ -58,3 +58,39 @@ layout: default
         <li>Unrestricted scope: currently focused on Life Sciences, but the scope is potentially unlimited (community feedback dependent).</li>
     </ul>
 </div>
+
+<!-- DocBot AI assistant (home page only) -->
+<link rel="stylesheet" href="https://docbot-64c680.gitdocs.ebi.ac.uk/dist/Chatbot-Modal.css">
+<script src="https://docbot-64c680.gitdocs.ebi.ac.uk/Chatbot-Modal.web.js" type="module"></script>
+<style>
+  /* DocBot widget – identifiers.org colours */
+  body #docbot-modal.docbot-modal {
+    --vf-color--blue: #0086b4;
+    --vf-color--blue--dark: #006b8f;
+    --vf-color--blue--light: #7fc2d9;
+    --vf-color__link: #0086b4;
+    --vf-color__link--hover: #006b8f;
+    --vf-color__link--focus: #006b8f;
+    --vf-color__button__background--primary: #0086b4;
+    --vf-color__button__border--primary: #0086b4;
+    --vf-theme--primary: #0086b4;
+    --vf-theme--primary--dark: #006b8f;
+    --vf-color__brand: #0086b4;
+    --vf-color__brand--dark: #006b8f;
+  }
+  body #docbot-modal .vf-chatbot-fab { background: #0086b4; }
+  body #docbot-modal .vf-chatbot-fab:hover { background: #006b8f; }
+  body #docbot-modal.docbot-modal .vf-chatbot-modal__send-button { background: #0086b4; }
+  body #docbot-modal.docbot-modal .vf-chatbot-message--user .vf-chatbot-message__content { background-color: #006b8f; color: #fff; }
+  body #docbot-modal.docbot-modal .vf-chatbot-sources__hide-link,
+  body #docbot-modal.docbot-modal .vf-chatbot-sources__toggle-link,
+  body #docbot-modal.docbot-modal .vf-chatbot-selector__clear--active,
+  body #docbot-modal.docbot-modal .vf-chatbot-modal__footnote a,
+  body #docbot-modal.docbot-modal .vf-banner__link { color: #0086b4; }
+  body #docbot-modal.docbot-modal .vf-chatbot-feedback__option--selected { background-color: #d9eef5; }
+</style>
+<docbot-modal
+  selectedteam="identifiers"
+  enableselector="false"
+  backendurl="https://www.ebi.ac.uk/docbot/api"
+></docbot-modal>
